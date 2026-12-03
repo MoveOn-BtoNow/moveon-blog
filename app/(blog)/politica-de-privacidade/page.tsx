@@ -36,11 +36,11 @@ export default async function PoliticaDePrivacidade() {
           </p>
           <h2>2. Dados tratados</h2>
           <p>
-            No formulÃ¡rio de contato, tratamos nome, e-mail corporativo,
-            empresa, cargo, relaÃ§Ã£o informada com a SAP e o desafio descrito
-            pelo titular. TambÃ©m mantemos registros tÃ©cnicos minimizados,
+            No formulário de contato, tratamos nome, e-mail corporativo,
+            empresa, cargo, relação informada com a SAP e o desafio descrito
+            pelo titular. Também mantemos registros técnicos minimizados,
             inclusive identificadores protegidos por hash e resultado da
-            verificaÃ§Ã£o antiabuso, quando habilitada.
+            verificação antiabuso, quando habilitada.
           </p>
           <p>
             Podemos tratar o endereço de e-mail fornecido na newsletter;

@@ -88,9 +88,10 @@ export default function CabecalhoSite({
               </Link>
             ))}
             {comAdmin && (
-              <Link className="cab-site-icone" href="/admin" aria-label="Abrir administração" title="Administração">
+              // Carregamento completo: /blog e /admin compartilham a mesma tela e o modo admin só é definido ao montar.
+              <a className="cab-site-icone" href="/admin" aria-label="Abrir administração" title="Administração">
                 <IconeAdmin />
-              </Link>
+              </a>
             )}
             <Ancora className="cab-site-cta" href={chamada.href} data-cta={chamada.dataCta}>
               Fale com especialista

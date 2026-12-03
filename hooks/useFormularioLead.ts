@@ -3,12 +3,11 @@
 import { type FormEvent, useEffect, useState } from "react";
 import type { ConfiguracaoFormularioLead } from "@/interfaces/formulario-lead";
 import type { Lead } from "@/interfaces/lead";
-import { DESTINO_LEADS, abrirEmailComLead, enviarLead } from "@/services/lead.service";
+import { abrirEmailComLead, enviarLead } from "@/services/lead.service";
 
 const MENSAGENS = {
   enviando: "Enviando...",
   enviado: "Mensagem enviada! A equipe MOVE.ON vai entrar em contato em breve.",
-  ativacao: `Quase lá: confirme a ativação no e-mail enviado para ${DESTINO_LEADS}. Abrindo seu e-mail para envio direto...`,
   falha: "Não foi possível enviar automaticamente. Abrindo seu programa de e-mail para enviar direto à MOVE.ON...",
 };
 
@@ -51,7 +50,7 @@ export function useFormularioLead(configuracao: ConfiguracaoFormularioLead) {
       setMensagem(MENSAGENS.enviado);
       return;
     }
-    setMensagem(resultado === "ativacao-pendente" ? MENSAGENS.ativacao : MENSAGENS.falha);
+    setMensagem(MENSAGENS.falha);
     abrirEmailComLead(lead);
   }
 

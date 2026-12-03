@@ -299,8 +299,9 @@
     :where(html:has(.lp-index)) blockquote{margin:18px 0 0;color:var(--text-soft)}
     :where(html:has(.lp-index)) .leadership-carousel{margin-top:42px;position:relative}
     :where(html:has(.lp-index)) #lideranca{background:#0d0d0d}
-    :where(html:has(.lp-index)) .leadership-head{display:flex;align-items:center;justify-content:center;gap:20px;text-align:center}
+    :where(html:has(.lp-index)) .leadership-head{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center}
     :where(html:has(.lp-index)) .leadership-head > div{width:100%}
+    :where(html:has(.lp-index)) .leadership-head .carousel-controls{justify-content:center}
     :where(html:has(.lp-index)) .leadership-head .section-title,:where(html:has(.lp-index)) .leadership-head .section-copy{margin-left:auto;margin-right:auto}
     :where(html:has(.lp-index)) .leadership-head .section-title{max-width:980px}
     :where(html:has(.lp-index)) .leadership-head .section-copy{max-width:900px;color:rgba(255,255,255,.82)}
@@ -616,7 +617,7 @@
       :where(html:has(.lp-index)) .service-icon{right:24px;top:30px}
       :where(html:has(.lp-index)) .service-watermark{right:-34px;bottom:-30px}
       :where(html:has(.lp-index)) .service-watermark svg{width:170px;height:170px}
-      :where(html:has(.lp-index)) .leadership-head{align-items:flex-start;flex-direction:column}
+      :where(html:has(.lp-index)) .leadership-head{align-items:center;flex-direction:column}
       :where(html:has(.lp-index)) .hero-photo{min-height:470px;border-radius:26px}
       :where(html:has(.lp-index)) .team-frame{min-height:430px}
       :where(html:has(.lp-index)) .about-section{padding:78px 0}

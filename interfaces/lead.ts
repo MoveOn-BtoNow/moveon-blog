@@ -14,8 +14,7 @@ export interface Lead {
 }
 
 /**
- * - `enviado`: o FormSubmit aceitou o lead.
- * - `ativacao-pendente`: o formulário ainda precisa ser ativado no e-mail da MOVE.ON.
+ * - `enviado`: o serviço de e-mail aceitou o lead.
  * - `falha`: não foi possível enviar automaticamente.
  */
-export type ResultadoEnvioLead = "enviado" | "ativacao-pendente" | "falha";
+export type ResultadoEnvioLead = "enviado" | "falha";

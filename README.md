@@ -19,7 +19,7 @@ Estrutura das landing pages (o código do blog continua em `app/(blog)/`). Cada 
   - PMO, Tax e COE SAP: `SecaoChamadaFaixa`, `SecaoContatoEspecialista` e `SecaoFaqAcordeao`.
 - `layout/`: estrutura comum a todo o site (cabeçalho, rodapé, menus e o elemento raiz das landing pages). O blog também usa o cabeçalho e o rodapé daqui.
 - `hooks/`: comportamentos reutilizáveis (menu, revelar ao rolar, contadores, carrossel, formulário, animação).
-- `services/lead.service.ts`: envio de leads pelo FormSubmit, com o e-mail do visitante como alternativa.
+- `services/lead.service.ts`: envio de leads por e-mail pela Lambda da MOVE.ON (AWS SES), com o e-mail do visitante como alternativa.
 - `interfaces/`: tipos e contratos dos dados.
 - `public/landing/`: imagens das landing pages.
 
