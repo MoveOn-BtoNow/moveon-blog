@@ -2,6 +2,27 @@
 
 Portal de conteúdo com interface pública, dashboard autenticado, PostgreSQL, métricas reais e upload seguro de imagens.
 
+## Landing pages e blog
+
+O site institucional (antigo repositório `MOVEON-LANDING-PAGE`) e o blog rodam na mesma aplicação, separados por dois grupos de rotas, cada um com seu próprio layout raiz (o CSS de um não afeta o outro):
+
+- `app/(landing)/`: página inicial em `/` e as soluções em `/pmo`, `/tax`, `/coe-sap`, `/clean-core-studio`, `/bpm`, `/blueprint`, `/4s4-governance` e `/4s4-operate`.
+- `app/(blog)/`: o blog, com a home em `/blog` e as demais páginas (`/admin`, `/publicacao/...`, `/sobre` etc.) nos mesmos endereços de antes.
+
+Estrutura das landing pages (o código do blog continua em `app/(blog)/`). Cada componente fica na sua própria pasta (`Nome/Nome.tsx` + `index.ts`, e o CSS dele quando houver):
+
+- `app/(landing)/<rota>/page.tsx`: só a rota e os metadados (SEO); chama a tela correspondente.
+- `screens/landing/<Tela>/`: a tela de verdade. Tem o arquivo principal (`pmo.tsx`, por exemplo), o CSS dela (`pmo.css`, escopado pela classe `.lp-<pagina>`), `components/` com as seções que só essa tela usa e `constants/` com o conteúdo (textos, menu, formulário, FAQ e dados estruturados).
+- `components/`: componentes reutilizáveis entre telas (formulário de lead, FAQ, selo do hero, animação de rede, Google Tag Manager).
+- `components/secoes/`: seções compartilhadas, montadas a partir do conteúdo de cada tela:
+  - páginas de solução (BPM, Blueprint, 4s4.Governance e 4s4.Operate): `SecaoHeroSolucao`, `Jornada`, `SecaoCenarios`, `SecaoComparativo`, `SecaoSolucoes`, `SecaoDiferenciais`, `SecaoChamadaBanner`, `SecaoComoFunciona`, `SecaoContato`, `SecaoFaq` e `CabecalhoSecao`;
+  - PMO, Tax e COE SAP: `SecaoChamadaFaixa`, `SecaoContatoEspecialista` e `SecaoFaqAcordeao`.
+- `layout/`: estrutura comum a todo o site (cabeçalho, rodapé, menus e o elemento raiz das landing pages). O blog também usa o cabeçalho e o rodapé daqui.
+- `hooks/`: comportamentos reutilizáveis (menu, revelar ao rolar, contadores, carrossel, formulário, animação).
+- `services/lead.service.ts`: envio de leads por e-mail pela Lambda da MOVE.ON (AWS SES), com o e-mail do visitante como alternativa.
+- `interfaces/`: tipos e contratos dos dados.
+- `public/landing/`: imagens das landing pages.
+
 ## Instalação automática no Ubuntu Server
 
 Na raiz do projeto, execute:
