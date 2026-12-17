@@ -4,7 +4,7 @@ export default function SecaoLogoStrip() {
       <div className="wide logo-marquee reveal">
         <div className="logo-row">
           <div className="client-logo">
-            <img src="/landing/clientes/cimed.png" alt="Cimed" />
+            <img className="logo-reduzido" src="/landing/clientes/cimed-branco.png" alt="Cimed" />
           </div>
           <div className="client-logo">
             <img src="/landing/clientes/kellogg.png" alt="Kellogg's" />
@@ -28,7 +28,16 @@ export default function SecaoLogoStrip() {
             <img src="/landing/clientes/arklok.png" alt="Arklok" />
           </div>
           <div className="client-logo">
-            <img src="/landing/clientes/cimed.png" alt="Cimed" />
+            <img className="logo-reduzido" src="/landing/clientes/ache.png" alt="Aché" />
+          </div>
+          <div className="client-logo">
+            <img src="/landing/clientes/ecorodovias.png" alt="Ecorodovias" />
+          </div>
+          <div className="client-logo">
+            <img src="/landing/clientes/intercement.png" alt="InterCement" />
+          </div>
+          <div className="client-logo">
+            <img className="logo-reduzido" src="/landing/clientes/cimed-branco.png" alt="Cimed" />
           </div>
           <div className="client-logo">
             <img src="/landing/clientes/kellogg.png" alt="Kellogg's" />
@@ -50,6 +59,15 @@ export default function SecaoLogoStrip() {
           </div>
           <div className="client-logo">
             <img src="/landing/clientes/arklok.png" alt="Arklok" />
+          </div>
+          <div className="client-logo">
+            <img className="logo-reduzido" src="/landing/clientes/ache.png" alt="Aché" />
+          </div>
+          <div className="client-logo">
+            <img src="/landing/clientes/ecorodovias.png" alt="Ecorodovias" />
+          </div>
+          <div className="client-logo">
+            <img src="/landing/clientes/intercement.png" alt="InterCement" />
           </div>
         </div>
       </div>

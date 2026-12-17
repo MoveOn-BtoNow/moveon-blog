@@ -26,7 +26,7 @@ export const cases: CaseCliente[] = [
     },
   },
   {
-    logo: { src: "/landing/clientes/cimed.png", alt: "CIMED" },
+    logo: { src: "/landing/clientes/cimed-branco.png", alt: "CIMED" },
     destaque: "100%",
     descricao: "das operações do Grupo Cimed cobertas",
     depoimento:
